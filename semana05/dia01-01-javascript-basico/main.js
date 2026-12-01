@@ -83,3 +83,42 @@ const p = 34.78   // precioUnitario
 // 3. Una variable "stock" con 10 unidades.
 // 4. Se venden 3: resta 3 al stock y muéstralo.
 const producto = "Polo";
+
+// TIPOS DE DATOS
+
+// Tipos de datos primitvos básicos
+
+// 1. Number (números)
+// Ejemplo: 123, 34.59, -67
+
+console.log(20)
+console.log(typeof 20) // number
+console.log(123)
+console.log(typeof 123) // number
+console.log(34.59)
+console.log(typeof 34.59) // number
+console.log(-67)
+console.log(typeof -67) // number
+console.log(Number.MAX_SAFE_INTEGER)
+console.log(Number.MIN_SAFE_INTEGER)
+
+// 2. String (texto)
+console.log("Victor")
+console.log(typeof "Victor") // string
+console.log('Victor')
+console.log(typeof 'Victor') // string
+
+// 3. Boolean (verdadero (true) o falso (false))
+console.log(true)
+console.log(typeof true) // boolean
+console.log(false)
+console.log(typeof false) // boolean
+
+// 4. undefined, no tiene valor aún y lo define el motor de js
+let z // Estoy declarando una variable
+console.log(z) // undefined
+
+// 5. null, intencionalmente está vacío
+let miVariable = null
+console.log(miVariable)
+
