@@ -131,3 +131,31 @@ const id = Symbol("id")
 const otroId = Symbol("id")
 
 console.log(id === otroId) // false
+
+// Cambiar el tipo de un dato
+
+const cantidad = "3" // Puede llegar desde un formulario
+const precioUnitario = 20
+
+console.log(cantidad * precioUnitario) // 60  ???
+console.log(cantidad + precioUnitario) // 320 ???
+console.log(Number(cantidad) + Number(precioUnitario)) // 23
+console.log(Number(333))
+console.log(typeof Number(333))
+console.log(Number(42.5))
+console.log(Number(-42.5))
+console.log(Number("42 soles")) // NaN - Not a Number
+
+// Operadores matemáticos
+
+console.log(1 + 3)
+console.log(6 - 5)
+console.log(2 * 8)
+console.log(2 / 8)
+console.log(10 / 2)
+console.log(7 % 2) // Residuo
+console.log(3 ** 2) // Exponente
+console.log(2 ** 4) // Exponente
+console.log(Math.pow(3, 2)) // Exponente
+
+// TODO: Ejercicio: Dadas dos variables, a con valor 10 y b con valor 3. Realiza una operación que permita obtener el residuo de la división entre a y b. Luego muestra el resultado en consola.
