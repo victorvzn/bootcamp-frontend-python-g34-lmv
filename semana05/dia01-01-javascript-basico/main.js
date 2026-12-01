@@ -183,3 +183,99 @@ const nota2 = "17";
 // 1. Muestra el promedio correcto (debe dar 15.5).
 // 2. Muestra si nota1 es igual al número 14 usando ===.
 console.log((nota1 + nota2) / 2); // Este cálculo está mal: arréglalo
+
+// TODO: Ejercicio: Definir las variables para hallar el área de un triángulo. Base = 10, Altura = 5. Imprimir el resultado en la consola.
+
+// Concatenación (unir textos)
+
+let nombre2 = "Victor"
+let edad2 = 40
+
+console.log("Hola" + nombre2) // HolaVictor
+console.log("Hola " + nombre2) // Hola Victor
+console.log("Hola " + nombre2 + ", tienes " + edad2 + " años.") // Hola Victor, tienes 40 años.
+// Mejor forma de concatenar (template strings) - backtick (altGr + })
+console.log(`Hola ${nombre2}, tienes ${edad2} años.`)
+
+// Condiciones (if)
+
+let numero = 4
+
+if (true) {
+  console.log('se cumple la condición')
+}
+
+if (numero % 2 === 0) { // Si es verdadera la condición se ejecuta el bloque entre las llaves
+  console.log('Es par')
+}
+
+let nota = 11
+
+if (nota >= 13) {
+  console.log('Aprobado')
+} else {
+  console.log('Desaprobado')
+}
+
+let hero = 'Spiderman'
+
+if (hero === 'Batman') {
+  console.log('Hola soy Bruce')
+} else if (hero === 'Spiderman') {
+  console.log('Hola soy Peter')
+} else if (hero === 'Ironman') {
+  console.log('Hola soy Tony')
+} else {
+  console.log('No soy un heroe 🤪')
+}
+
+// TODO: Investiguen la estructura switch (mdn)
+
+// ESTRUCTURAS REPETITIVAS (for, while, do while)
+
+// for (Sirve para repetir una o varias instrucciones)
+
+// Ejercicio: imprimir en consola los números del 0 al 9
+
+// console.log(0)
+// console.log(1)
+// console.log(2)
+// console.log(3)
+// console.log(4)
+// console.log(5)
+// console.log(6)
+// console.log(7)
+// console.log(8)
+// console.log(9)
+
+console.log('FOR')
+
+for (let i = 0; i < 10; i++) { // i++ <> i = i + 1
+  console.log(i)
+}
+
+// while
+
+console.log('WHILE')
+
+let j = 0
+
+while (j < 10) {
+  console.log(j)
+
+  j++
+}
+
+// do while
+
+// TODO: investiguen la diferencia con while
+
+// EJERCICIOS
+
+// 1. Dado un número, mostrar "par y mayor a 10", "par y menor o igual a 10", "Impar"
+
+// 2. Dado un número entero, escribe un programa que:
+// - Muestre "fizzbuzz" si el número es divisible entre 3 y 5.
+// - Muestre "fizz" si el número es divisible solo entre 3.
+// - Muestre "buzz" si el número es divisible solo entre 5.
+// - En cualquier otro caso, debe mostrar el mismo número.
