@@ -122,3 +122,12 @@ console.log(z) // undefined
 let miVariable = null
 console.log(miVariable)
 
+// 6. bigint, son números enteros de gran tamaño
+const numeroGrande = 12345678901234567890n
+console.log(numeroGrande)
+
+// 7. symbol, identificadore únicos
+const id = Symbol("id")
+const otroId = Symbol("id")
+
+console.log(id === otroId) // false
