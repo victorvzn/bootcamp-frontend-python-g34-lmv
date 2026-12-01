@@ -25,9 +25,61 @@ LÍNEAS */
 
 // Crear variables con "let" y "const"
 
+// CONST - un valor fijo
+
 const nombre = "Victor"
 const apellido = "Villazón" // No se pueden modificar durante el programa
 const edad = 20 // Si es modificable durante el programa
 
 // edad = 25 // ❌ Uncaught TypeError: Assignment to constant variable.
+// const hola //  ❌ declarations must be initialized.
 
+// LET - un valor que puede cambiar
+
+let puntos = 0
+console.log(puntos)
+
+puntos = 10
+console.log(puntos)
+
+puntos = puntos + 5
+console.log(puntos)
+
+// REGLA: Siempre usen const al principio y después si necesitan cambiar el valor, cámbienlo por let.
+
+// Variables sin valores
+
+let contenido
+console.log(contenido) // undefined
+
+// Cómo nombrarlas: buenos nombres
+
+// Reglas:
+// 1. Siempre empiezan con letras, _ o $
+const precio = 22.90
+const _subtotal = 199.90
+const $subtotal = 199.90
+// 2. No deben contener espacio ni guiones
+// const precio total = 222 // ❌
+// const precio-total = 222 // ❌
+// 3. No debemos usar palabras resevadas
+// const let = 999 // ❌
+// const const = 999 // ❌
+// const class = 999 // ❌
+// const void = '0aa'
+// 4. Sí distingue mayúsculas y minúsculas
+const miEdad = 90
+const MiEdad = 40
+
+// TIP: Por convención, los nombres de variables se escriben en camelCase (la primera palabra va en minúscula y las demás empeizan con máyuscula) Ejemplo: precioConDescuento o nombreCompleto
+
+// CONSEJO: Eviten poner nombres muy cortos que no expliquen para que sirve la variable
+const x = 3.1415  // PI
+const p = 34.78   // precioUnitario
+
+// TODO: Crea las variables que faltan y muestra el resultado.
+// 1. Una constante con el nombre de un producto.
+// 2. Una constante con su precio.
+// 3. Una variable "stock" con 10 unidades.
+// 4. Se venden 3: resta 3 al stock y muéstralo.
+const producto = "Polo";
