@@ -159,3 +159,27 @@ console.log(2 ** 4) // Exponente
 console.log(Math.pow(3, 2)) // Exponente
 
 // TODO: Ejercicio: Dadas dos variables, a con valor 10 y b con valor 3. Realiza una operación que permita obtener el residuo de la división entre a y b. Luego muestra el resultado en consola.
+
+// Comparar: === y no ==
+
+// Para saber si dos valores son iguales, y siempre devuelve un boolean(false o true)
+
+// === (igualdad estricta): compara el valor y el tipo de dato
+// ==  (igualdad débil): convierte los tipos antes de comparar
+
+console.log(5 === 5)   // true
+console.log(5 === "5") // false
+
+console.log(5 == 5)   // true ??
+console.log(5 == "5") // true ??
+
+const cadena = "Jose"
+console.log(cadena === "Jose") // true
+
+// TODO: Ejercicio: Las dos notas llegaron como texto de un formulario.
+const nota1 = "14";
+const nota2 = "17";
+
+// 1. Muestra el promedio correcto (debe dar 15.5).
+// 2. Muestra si nota1 es igual al número 14 usando ===.
+console.log((nota1 + nota2) / 2); // Este cálculo está mal: arréglalo
