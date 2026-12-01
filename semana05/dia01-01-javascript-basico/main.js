@@ -279,3 +279,5 @@ while (j < 10) {
 // - Muestre "fizz" si el número es divisible solo entre 3.
 // - Muestre "buzz" si el número es divisible solo entre 5.
 // - En cualquier otro caso, debe mostrar el mismo número.
+
+// 10. Funciones
