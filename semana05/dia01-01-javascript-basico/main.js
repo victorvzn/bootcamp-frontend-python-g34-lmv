@@ -327,5 +327,29 @@ console.log(esPar(7)) // false
 // TODO: Ejercicios
 
 // 1. Crear una función que reciba un número y devuelva el doble de ese número por consola
+
+function doble(numero) {
+  return numero * 2
+}
+
+console.log(doble(8))
+console.log(doble(389))
+
 // 2. Crear una función que reciba dos números y devuelva el mayor por consola
+
+function encontrarElMayor(numero1, numero2) {
+  if (numero1 > numero2) {
+    return numero1
+  } else if (numero2 > numero1) {
+    return numero2
+  } else {
+    return "Los números son iguales"
+  }
+}
+
+console.log(encontrarElMayor(10, 20)) // 20
+console.log(encontrarElMayor(78, 8))  // 78
+console.log(encontrarElMayor(66, 66)) // Los números son iguales
+
 // 3. Reutilizar el ejercicio de fizzBuzz usando funciones de tal forma que puedan llamarlo de la siguiente manera. Ej. fizzBuzz(15) -> fizzbuzz
+
