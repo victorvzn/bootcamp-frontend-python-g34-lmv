@@ -75,3 +75,35 @@ console.log(listaDeNombres.length) // 2
 console.log(listaDeValores.length) // 10
 
 // TODO: Otras funciones - slice (Investiguen)
+
+// TODO: Ejercicios
+// 1. Eliminar números repetidos: Dado un array de números, crea un nuevo array que contenga únicamente los números que aparecen una sola vez. No modifiques el array original.
+const numerosPositivos = [5, 2, 8, 5, 3, 2, 9, 8, 1];
+// Resultado esperado: [3, 9, 1]
+
+// 2. Eliminar números negativos: Dado un array de números positivos, negativos y ceros, elimina todos los números negativos del mismo array utilizando splice().
+const numerosNegativos = [10, -5, 8, -2, 0, 15, -9, 4, -1];
+// Resultado esperado: [10, 8, 0, 15, 4]
+
+// 3. Encontrar el segundo mayor: Dado un array de números desordenados, encuentra el segundo número más grande sin ordenar el array. Si hay números repetidos, considera únicamente valores distintos.
+const numerosDesordenados = [12, 45, 7, 89, 23, 89, 34, 56];
+// Resultado esprado: 56
+
+// MÉTODOS DE ARREGLOS (INCLUDES, FILTER, MAP, SORT, FOREACH, REDUCE)
+
+// Método INCLUDES, nos indica si el valor que se pasa como parámetro se encuentra en el arreglo y siempre devuelve un boolean(true o false)
+
+const lenguajes = ['javascript', 'php', 'python', 'C', 'c++', 'java', 'python']
+
+console.log(lenguajes.includes('java')) // true: java
+console.log(lenguajes.includes('cobol')) // false: cobol
+
+// Método FILTER, nos ayuda a ubicar un elemento dentro de un arreglo usando una condición y devuelve un nuevo arreglo con lo que encontró.
+
+const resultado = lenguajes.filter(function(lenguaje) {
+  // return lenguaje === 'java'
+  // return lenguaje === 'python'
+  return lenguaje.toLowerCase().includes('c')
+})
+
+console.log(resultado)
