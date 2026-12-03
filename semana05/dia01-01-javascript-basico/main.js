@@ -306,4 +306,26 @@ function saludarConNombre(nombre) {
 saludarConNombre('Victor')
 saludarConNombre()
 
+// Funciones que retornan valores
 
+function sumar(a, b) {
+  // return a + b // Devuelve solo el resulta de lo que se opere
+  const suma = a + b
+
+  return suma
+}
+
+console.log(sumar(2, 3)) // 5
+
+function esPar(numero) {
+  return numero % 2 === 0
+}
+
+console.log(esPar(4)) // true
+console.log(esPar(7)) // false
+
+// TODO: Ejercicios
+
+// 1. Crear una función que reciba un número y devuelva el doble de ese número por consola
+// 2. Crear una función que reciba dos números y devuelva el mayor por consola
+// 3. Reutilizar el ejercicio de fizzBuzz usando funciones de tal forma que puedan llamarlo de la siguiente manera. Ej. fizzBuzz(15) -> fizzbuzz
