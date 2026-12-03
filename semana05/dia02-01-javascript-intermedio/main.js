@@ -107,3 +107,16 @@ const resultado = lenguajes.filter(function(lenguaje) {
 })
 
 console.log(resultado)
+
+// Método MAP, evalua un arreglo, lo modifica y hay que pasarle una función. Nos devuelve un arreglo modificado. Siempre devuelve un nuevo arreglo.
+
+console.log(lenguajes)
+
+const nombreConTituloEspecial = lenguajes.map(function(lenguaje) {
+  // Lógica para evaluar y modificar el arreglo
+  // return lenguaje
+  // return 'hola'
+  return '*' + lenguaje + '*'
+})
+
+console.log(nombreConTituloEspecial)
