@@ -281,3 +281,29 @@ while (j < 10) {
 // - En cualquier otro caso, debe mostrar el mismo número.
 
 // 10. Funciones
+console.log('FUNCIONES ------------')
+// Una función es un bloque de código reutilizable que hace una tarea.
+
+// ENTRADA -> [LÓGICA] -> SALIDA CON EL RESULTADO
+
+function saludar() {
+  // LÓGICA DE LA FUNCIÓN
+  console.log('¡Hola a las funciones!')
+}
+
+console.log('hola')
+
+saludar() // Ejecutar la función
+saludar() // Ejecutar la función
+saludar() // Ejecutar la función
+
+// Funciones con parámetros
+
+function saludarConNombre(nombre) {
+  console.log('Hola ' + nombre)
+}
+
+saludarConNombre('Victor')
+saludarConNombre()
+
+
