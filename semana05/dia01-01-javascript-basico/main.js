@@ -353,3 +353,58 @@ console.log(encontrarElMayor(66, 66)) // Los números son iguales
 
 // 3. Reutilizar el ejercicio de fizzBuzz usando funciones de tal forma que puedan llamarlo de la siguiente manera. Ej. fizzBuzz(15) -> fizzbuzz
 
+// Métodos de cadenas de texto
+
+// Propiedad .length
+
+console.log("Hola".length) // 4
+
+// Acceder a caracteres, cada letra tiene una posición (empieza con 0)
+
+let miNombre = 'Victor'
+
+console.log(miNombre)
+console.log(miNombre[0])
+console.log(miNombre[1])
+console.log(miNombre[2])
+
+// Métodos importantes de las cadenas de texto
+
+console.log(miNombre.toLowerCase())
+console.log(miNombre.toUpperCase())
+console.log(miNombre.includes('to')) // true
+console.log(miNombre.includes('hola')) // false
+
+// TODO: EJERCICIOS
+
+// 1. Dado un string, crear una función llamada evaluarTexto que devuelva: "Largo" si tiene más de 10 caracteres y "Corto" si tiene 10 o menos.
+
+function evaluarTexto(texto) {
+  if (texto.length > 10) {
+    return "Largo"
+  } else {
+    return "Corto"
+  }
+}
+
+console.log(evaluarTexto("Hola mundo")) // Corto
+console.log(evaluarTexto("Jvascript me gusta mucho")) // Largo
+
+// 2. Dado un string, crear una función llamada invertirTexto que devuelve el texto invertido. Ej. hola -> aloh
+
+function invertirTextoV1(texto) {
+  return texto.split("").reverse().join("")
+}
+
+function invertirTextoV2(texto) {
+  let textoInvertido = ""
+
+  for (let i = texto.length - 1; i >= 0; i--) {
+    textoInvertido = textoInvertido + texto[i]
+  }
+
+  return textoInvertido
+}
+
+console.log(invertirTextoV2('hola')) // aloh
+console.log(invertirTextoV2('rodrigo')) // ogirdor
