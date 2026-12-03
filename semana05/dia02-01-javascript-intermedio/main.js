@@ -36,3 +36,42 @@ console.log(listaDeValores[9][2]) // i: arreglo dentro de otro arreglo
 listaDeValores[3] = 'Elisbaan'
 listaDeValores[7] = 2026
 console.log(listaDeValores)
+
+// Insertar nuevos elementos en un arreglo al final (push)
+
+const listaDeNombres = ['Favio', 'Luis']
+
+console.log(listaDeNombres)
+
+listaDeNombres.push('Victor')
+listaDeNombres.push('Rodrigo')
+
+console.log(listaDeNombres)
+
+// Remover elementos del final de un arreglo (pop)
+
+listaDeNombres.pop()
+listaDeNombres.pop()
+listaDeNombres.pop()
+
+console.log(listaDeNombres)
+
+// Insertar un elemento en una posición determinada
+
+listaDeNombres.splice(0, 0, 'CÓDIGO')
+listaDeNombres.splice(1, 0, 'TECSUP')
+
+console.log(listaDeNombres)
+
+// Eliminar un elemento en un posición determinada
+
+listaDeNombres.splice(1, 1)
+
+console.log(listaDeNombres)
+
+// Obtener el tamaño de nuestro arreglo
+
+console.log(listaDeNombres.length) // 2
+console.log(listaDeValores.length) // 10
+
+// TODO: Otras funciones - slice (Investiguen)
