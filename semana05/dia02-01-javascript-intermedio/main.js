@@ -243,6 +243,14 @@ const alumnos = [
   { nombre: 'Carla', nota: 18 },
 ]
 
-// Traer solo los nombres de los alumnos que tengan la nota mayor o igual a 14
+// Traer solo los nombres de los alumnos y que tengan la nota mayor o igual a 14
 
-const nombres = ???
+const nombres = alumnos
+  .filter(function(alumno) {
+    return alumno.nota >= 14
+  })
+  .map(function (alumno) {
+    return alumno.nombre
+  })
+
+console.log(nombres) // ['Ana', 'Carla']
