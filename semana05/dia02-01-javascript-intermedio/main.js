@@ -181,5 +181,13 @@ const sumatoriaConReduce = numeros2.reduce(function(acumulador, valorActual) {
   return acumulador + valorActual
 }, 0)
 
+
 console.log(sumatoriaConReduce) // 202
 
+// OBJETOS, una forma de guardar información en pares de clave: valor
+
+// Un objeto sirve para agrupar datos relacionados en en solo lugar
+
+const miObjetoVacio = {}
+
+console.log(miObjetoVacio)
