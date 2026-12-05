@@ -1,4 +1,4 @@
-// TODO: Resolver los siguientes ejercicios para el lunes y compartir conmigo su repositorio con las soluciones en el canal Frontend - Retos #semana-05.
+// TODO: Resolver los siguientes 30 ejercicios para el lunes y compartir conmigo su repositorio con las soluciones en el canal Frontend - Retos #semana-05.
 
 // Ejercicio 1: Contar vocales
 // Descripción: Retorna cuántas vocales contiene un texto dado, sin importar mayúsculas.
