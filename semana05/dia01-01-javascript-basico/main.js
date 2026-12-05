@@ -180,6 +180,18 @@ console.log(cadena === "Jose") // true
 const nota1 = "14";
 const nota2 = "17";
 
+// Operadores lógicos (AND, OR, NEGACIÓN)
+
+console.log(true && false) // false
+console.log(true && true) // true
+
+console.log(true || false) // true
+console.log(false || true) // true
+console.log(false || false) // false
+
+console.log(!true) // false
+console.log(!false) // true
+
 // 1. Muestra el promedio correcto (debe dar 15.5).
 // 2. Muestra si nota1 es igual al número 14 usando ===.
 console.log((nota1 + nota2) / 2); // Este cálculo está mal: arréglalo
