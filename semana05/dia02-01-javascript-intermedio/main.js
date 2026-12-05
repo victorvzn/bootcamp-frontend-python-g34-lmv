@@ -232,3 +232,17 @@ persona['juegos favoritos'] = ['Crash Team Racing', 'Mario', 'Minecraft', 'GTA 6
 console.log(persona)
 
 console.log(persona.suma(5, 9)) // 14
+
+// Encadenar funciones
+
+// Podemos encadenar metodos de arreglos por que cada uno devuelve un arreglo (map, filter, reduce)
+
+const alumnos = [
+  { nombre: 'Ana', nota: 15 },
+  { nombre: 'Luis', nota: 9 },
+  { nombre: 'Carla', nota: 18 },
+]
+
+// Traer solo los nombres de los alumnos que tengan la nota mayor o igual a 14
+
+const nombres = ???
