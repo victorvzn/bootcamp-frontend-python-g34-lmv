@@ -252,5 +252,6 @@ const nombres = alumnos
   .map(function (alumno) {
     return alumno.nombre
   })
+  
 
 console.log(nombres) // ['Ana', 'Carla']
