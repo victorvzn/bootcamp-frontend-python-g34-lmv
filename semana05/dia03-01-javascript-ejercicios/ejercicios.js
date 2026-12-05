@@ -70,7 +70,9 @@ console.log(invertirTexto('')) // → ''
 // Descripción: Retorna la suma total de todos los números en un array.
 
 function sumarArray(arr = []) {
-  return 0;
+  return arr.reduce(function (acumulador, numeroActual) {
+    return acumulador + numeroActual
+  }, 0);
 }
 
 console.log('Ejercicio 4: Sumar array')
@@ -136,7 +138,19 @@ console.log(mayorNumero([1, 5, 3])) // → 5
 // Descripción: Repite un texto N veces separados por espacio.
 
 function repetirTexto(texto = '', veces = 1) {
-  return texto;
+  // return Array(veces).fill(texto).join(' ')
+
+  let resultado = ''
+
+  for (let i = 0; i < veces; i++) {
+    if (i > 0) {
+      resultado = resultado + ' '
+    }
+
+    resultado = resultado + texto
+  }
+
+  return resultado
 }
 
 console.log('Ejercicio 9: Repetir texto')
