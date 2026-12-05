@@ -197,7 +197,10 @@ const persona = {
   edad: 28,
   esProgramador: true,
   "mi color favorito": 'azúl',
-  coloresFavoritos: ['rosado', 'rojo', 'verde']
+  coloresFavoritos: ['rosado', 'rojo', 'verde'],
+  suma(a, b) {
+    return a + b
+  }
 }
 
 // Leer campos(claves) de un objeto (notación de punto y la de corchete)
@@ -210,3 +213,22 @@ console.log(persona.coloresFavoritos) // ['rosado', 'rojo', 'verde']
 console.log(persona.coloresFavoritos[2]) // verde
 console.log(persona['mi color favorito']) // azúl
 console.log(persona.estadoCivil) // undefined
+
+persona.edad = 125
+console.log(persona)
+
+// Eliminar las propiedades de un objeto
+
+delete persona.esProgramador
+persona.coloresFavoritos = undefined
+
+console.log(persona)
+
+// Insertar una nueva propiedad a un objeto
+
+persona.platilloFavorito = 'Ceviche de conchas negras'
+persona['juegos favoritos'] = ['Crash Team Racing', 'Mario', 'Minecraft', 'GTA 6']
+
+console.log(persona)
+
+console.log(persona.suma(5, 9)) // 14
