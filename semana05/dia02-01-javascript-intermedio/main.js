@@ -191,3 +191,22 @@ console.log(sumatoriaConReduce) // 202
 const miObjetoVacio = {}
 
 console.log(miObjetoVacio)
+
+const persona = {
+  nombre: 'Miguel',
+  edad: 28,
+  esProgramador: true,
+  "mi color favorito": 'azúl',
+  coloresFavoritos: ['rosado', 'rojo', 'verde']
+}
+
+// Leer campos(claves) de un objeto (notación de punto y la de corchete)
+
+console.log(persona)
+console.log(persona.nombre) // Miguel
+console.log(persona.edad) // 28
+console.log(persona.esProgramador) // true
+console.log(persona.coloresFavoritos) // ['rosado', 'rojo', 'verde']
+console.log(persona.coloresFavoritos[2]) // verde
+console.log(persona['mi color favorito']) // azúl
+console.log(persona.estadoCivil) // undefined
