@@ -261,3 +261,160 @@ console.log('Ejercicio 20: Texto a lista')
 console.log(textoALista(' manzana, pera , uva')) // → ['manzana', 'pera', 'uva']
 console.log(textoALista('a,b,c')) // → ['a', 'b', 'c']
 console.log(textoALista('')) // → []
+
+
+// Ejercicio 21: Duplicar precios
+// Descripción: Genera un nuevo array con los precios de los productos duplicados.
+
+function duplicarPrecios(productos = []) {
+  return [];
+}
+
+console.log('Ejercicio 21: Duplicar precios')
+console.log(duplicarPrecios([
+  { nombre: 'Mouse', precio: 50 },
+  { nombre: 'Teclado', precio: 80 },
+  { nombre: 'Monitor', precio: 500 }
+])) // → [100, 160, 1000]
+
+
+// Ejercicio 22: Filtrar usuarios activos
+// Descripción: Obtén los usuarios que tengan su cuenta activa y sean mayores de edad.
+
+function filtrarUsuariosActivos(usuarios = []) {
+  return [];
+}
+
+console.log('Ejercicio 22: Filtrar usuarios activos')
+console.log(filtrarUsuariosActivos([
+  { nombre: 'Ana', edad: 25, activo: true },
+  { nombre: 'Luis', edad: 17, activo: true },
+  { nombre: 'Pedro', edad: 30, activo: false },
+  { nombre: 'Maria', edad: 22, activo: true }
+])) // → [{ nombre: 'Ana', edad: 25, activo: true }, { nombre: 'Maria', edad: 22, activo: true }]
+
+
+// Ejercicio 23: Sumar las ventas
+// Descripción: Calcula el monto total de todas las ventas realizadas.
+
+function sumarVentas(ventas = []) {
+  return 0;
+}
+
+console.log('Ejercicio 23: Sumar las ventas')
+console.log(sumarVentas([
+  { producto: 'Laptop', monto: 2500 },
+  { producto: 'Mouse', monto: 50 },
+  { producto: 'Teclado', monto: 150 },
+  { producto: 'Monitor', monto: 900 }
+])) // → 3600
+
+
+// Ejercicio 24: Filtrar pedidos prioritarios
+// Descripción: Obtén los pedidos cuyos identificadores se encuentren dentro del array de pedidos prioritarios.
+
+function filtrarPedidosPrioritarios(pedidos = [], prioritarios = []) {
+  return [];
+}
+
+console.log('Ejercicio 24: Filtrar pedidos prioritarios')
+console.log(filtrarPedidosPrioritarios([
+  { id: 101, producto: 'Laptop', monto: 2500 },
+  { id: 102, producto: 'Mouse', monto: 50 },
+  { id: 103, producto: 'Teclado', monto: 150 },
+  { id: 104, producto: 'Monitor', monto: 900 }
+], [101, 103])) // → [{ id: 101, producto: 'Laptop', monto: 2500 }, { id: 103, producto: 'Teclado', monto: 150 }]
+
+
+// Ejercicio 25: Obtener nombres completos
+// Descripción: Transforma el array de usuarios en un array que contenga únicamente sus nombres completos.
+
+function obtenerNombresCompletos(usuarios = []) {
+  return [];
+}
+
+console.log('Ejercicio 25: Obtener nombres completos')
+console.log(obtenerNombresCompletos([
+  { nombre: 'Carlos', apellido: 'Perez', edad: 25 },
+  { nombre: 'Lucia', apellido: 'Torres', edad: 30 },
+  { nombre: 'Mario', apellido: 'Lopez', edad: 22 }
+])) // → ['Carlos Perez', 'Lucia Torres', 'Mario Lopez']
+
+
+// Ejercicio 26: Calcular sueldo por área
+// Descripción: Calcula cuánto dinero se paga en total a los empleados que pertenecen al área de programación.
+
+function calcularSueldoPorArea(empleados = []) {
+  return 0;
+}
+
+console.log('Ejercicio 26: Calcular sueldo por área')
+console.log(calcularSueldoPorArea([
+  { nombre: 'Ana', area: 'Programacion', sueldo: 2500 },
+  { nombre: 'Luis', area: 'Diseño', sueldo: 1800 },
+  { nombre: 'Pedro', area: 'Programacion', sueldo: 3000 },
+  { nombre: 'Maria', area: 'Marketing', sueldo: 2000 }
+])) // → 5500
+
+
+// Ejercicio 27: Aplicar descuentos
+// Descripción: Genera un nuevo array de productos aplicando un descuento del 20%, conservando sus demás propiedades.
+
+function aplicarDescuentos(productos = []) {
+  return [];
+}
+
+console.log('Ejercicio 27: Aplicar descuentos')
+console.log(aplicarDescuentos([
+  { nombre: 'Laptop', precio: 3000, stock: 5 },
+  { nombre: 'Celular', precio: 1500, stock: 10 },
+  { nombre: 'Tablet', precio: 1000, stock: 7 }
+])) // → [{ nombre: 'Laptop', precio: 2400, stock: 5 }, { nombre: 'Celular', precio: 1200, stock: 10 }, { nombre: 'Tablet', precio: 800, stock: 7 }]
+
+
+// Ejercicio 28: Usuarios con intereses en común
+// Descripción: Obtén los usuarios que tengan al menos uno de los intereses buscados.
+
+function filtrarUsuariosPorIntereses(usuarios = [], interesesBuscados = []) {
+  return [];
+}
+
+console.log('Ejercicio 28: Usuarios con intereses en común')
+console.log(filtrarUsuariosPorIntereses([
+  { nombre: 'Ana', intereses: ['musica', 'deporte'] },
+  { nombre: 'Luis', intereses: ['lectura', 'cine'] },
+  { nombre: 'Pedro', intereses: ['deporte', 'videojuegos'] },
+  { nombre: 'Maria', intereses: ['cocina', 'musica'] }
+], ['deporte', 'musica'])) // → [{ nombre: 'Ana', intereses: ['musica', 'deporte'] }, { nombre: 'Pedro', intereses: ['deporte', 'videojuegos'] }, { nombre: 'Maria', intereses: ['cocina', 'musica'] }]
+
+
+// Ejercicio 29: Calcular valor del inventario
+// Descripción: Calcula el valor total del inventario multiplicando el precio por el stock de cada producto.
+
+function calcularValorInventario(productos = []) {
+  return 0;
+}
+
+console.log('Ejercicio 29: Calcular valor del inventario')
+console.log(calcularValorInventario([
+  { nombre: 'Laptop', precio: 2500, stock: 3 },
+  { nombre: 'Mouse', precio: 50, stock: 10 },
+  { nombre: 'Teclado', precio: 150, stock: 5 }
+])) // → 9000
+
+
+// Ejercicio 30: Resumen de compras
+// Descripción: Obtén los nombres de los productos comprados y calcula el monto total de las compras completadas.
+
+function resumenCompras(compras = []) {
+  return {};
+}
+
+console.log('Ejercicio 30: Resumen de compras')
+console.log(resumenCompras([
+  { producto: 'Laptop', precio: 2500, estado: 'completado' },
+  { producto: 'Mouse', precio: 80, estado: 'pendiente' },
+  { producto: 'Teclado', precio: 150, estado: 'completado' },
+  { producto: 'Monitor', precio: 900, estado: 'completado' },
+  { producto: 'Audifonos', precio: 120, estado: 'cancelado' }
+])) // → { productos: ['Laptop', 'Teclado', 'Monitor'], total: 3550 }
