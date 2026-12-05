@@ -4,8 +4,23 @@
 // Descripción: Retorna cuántas vocales contiene un texto dado, sin importar mayúsculas.
 
 function contarVocales(texto) {
-  return 0
+  const vocales = 'aeiouáéíóú'
+  let contador = 0
+
+  for (let i = 0; i < texto.length; i++) {
+    const letra = texto[i].toLowerCase()
+
+    if (vocales.includes(letra)) {
+      contador = contador + 1
+    }
+  }
+
+  return contador
 }
+
+// function contarVocales(texto) {
+//   return [...texto.toLowerCase()].filter(c => 'aeiou'.includes(c)).length;
+// }
 
 console.log('Ejercicio 1: Contar vocales')
 console.log(contarVocales('Hola Mundo')) //  → 4
