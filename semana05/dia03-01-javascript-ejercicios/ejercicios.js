@@ -33,7 +33,17 @@ console.log(contarVocales('Programación')) //  → 5
 // Descripción: Elimina elementos duplicados de un array manteniendo el orden.
 
 function eliminarDuplicados(arr = []) {
-  return []
+  // return [...new Set(arr)]
+
+  const resultado = []
+
+  for (let i = 0; i < arr.length; i++) {
+    if(!resultado.includes(arr[i])) {  // si no se encuentra arr[i] en resultado entonces lo agrego a resultado
+      resultado.push(arr[i])
+    }
+  }
+
+  return resultado
 }
 
 console.log('Ejercicio 2: Eliminar duplicados')
