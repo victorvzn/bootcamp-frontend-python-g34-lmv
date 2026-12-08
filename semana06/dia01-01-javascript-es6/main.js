@@ -15,7 +15,7 @@ const miObjeto = {
   nombre: 'Victor',
   apellido: 'Villazón',
   colorFavorito: 'verde',
-  edad: 40,
+  edad: 45,
 }
 
 // Sin destructuring
@@ -34,3 +34,27 @@ console.log(colorFavorito)
 
 // Alias en destructuring de objetos
 
+const { edad: miEdad } = miObjeto
+
+console.log(edad)
+console.log(miEdad)
+
+// DESTRUCTURING EN ARRAYS
+
+const amigos = ['leo', 'marcial', 'samy', 'mateo', 'andre', 'victor']
+
+// Sin destructuring
+
+const amigoLeo = amigos[0]
+const amigoSamy = amigos[2]
+const amigoAndre = amigos[4]
+
+console.log(amigoLeo, amigoSamy, amigoAndre)
+
+// Con destructuring
+
+const [amigo1, amigo2, amigo3, amigo4, , amigo6] = amigos
+
+console.log(amigo1, amigo2, amigo3, amigo4, amigo6)
+
+// DESTRUCTURING + SPREAD OPERATOR (...)
