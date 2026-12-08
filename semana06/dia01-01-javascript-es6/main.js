@@ -58,3 +58,47 @@ const [amigo1, amigo2, amigo3, amigo4, , amigo6] = amigos
 console.log(amigo1, amigo2, amigo3, amigo4, amigo6)
 
 // DESTRUCTURING + SPREAD OPERATOR (...)
+
+// Extrae las propiedades de un objeto/arreglo para reutilizar en otros objetos/arreglos
+
+const producto = {
+  nombre: 'Laptop',
+  precio: 7599,
+  categoria: 'tech',
+}
+
+const cliente = {
+  nombre: 'Jorge',
+  isVip: true
+}
+
+// ¿Cómo juntamos las propiedades producto y cliente en un solo objeto?
+
+console.log(producto + cliente) // ❌💔😵 [object Object][object Object]
+
+const nuevoObjeto1 = { producto: producto, cliente: cliente}
+
+console.log(nuevoObjeto1)
+
+const nuevoObjeto2 = { ...producto, ...cliente }
+
+console.log(nuevoObjeto2) // El nombre del producto fue sobreescrito ¡CUDIDADO!
+
+// SPREAD OPERATOR EVITANDO "COLISIONES DE PROPIEDADES"
+
+const nuevoObjetoSinColisiones = {
+  producto: producto,
+  cliente: cliente
+}
+
+console.log(nuevoObjetoSinColisiones)
+console.log(nuevoObjetoSinColisiones.producto.nombre)
+console.log(nuevoObjetoSinColisiones.cliente.nombre)
+
+// OTROS MÉTODOS DE OBJETOS
+
+console.log(Object.keys(producto)) // Obtenemos solo las claves(keys) del objeto y son devueltas en un arreglo
+console.log(Object.values(producto)) // Obtenemos solo las valores(Values) del objeto y son devueltas en un arreglo
+console.log(Object.entries(producto)) // Convertimos un objeto en un arreglo y lo que devuelve es un arreglo de arreglos
+
+// 
