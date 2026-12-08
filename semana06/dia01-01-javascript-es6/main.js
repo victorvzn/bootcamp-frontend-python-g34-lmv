@@ -101,5 +101,49 @@ console.log(Object.keys(producto)) // Obtenemos solo las claves(keys) del objeto
 console.log(Object.values(producto)) // Obtenemos solo las valores(Values) del objeto y son devueltas en un arreglo
 console.log(Object.entries(producto)) // Convertimos un objeto en un arreglo y lo que devuelve es un arreglo de arreglos
 
-// Arrow function, let, const, template strings, destructuring, clases, módulos, promesas
+// Arrow functions, let, const, template strings, destructuring, clases, módulos, promesas
 
+// ARROW FUNTION: () => {}
+
+// Es una forma corta de escribir una función
+
+// FOrma larga
+
+function nombreDeLaFuncion(parametro1, parametro2) {
+  return 'Hola a todos!'
+}
+
+console.log(nombreDeLaFuncion())
+
+// Forma corta con Arrow functions
+
+const nombreDeLafuncion2 = () => console.log('Hola a todos nuevamente')
+
+console.log(nombreDeLafuncion2())
+
+// Funciones con parámetros en multiples líneas
+
+const saludoEnMayusculasArrowFn = (nombre) => {
+  const nombreEnMayusculas = nombre.toUpperCase()
+
+  return 'Hola ' + nombreEnMayusculas
+}
+
+console.log(saludoEnMayusculasArrowFn('victor'))
+
+// Funciones con parámetros en una línea con retorno implícito
+
+const sumaArrowFn = (numero1, numero2) => numero1 + numero2
+
+console.log(sumaArrowFn(2, 5))
+
+// FUncions con valores por defecto
+
+const otroSaludoEnMayusculasArrowFn = (nombre = 'Anónimo') => {
+  const nombreEnMayusculas = nombre.toUpperCase()
+
+  return 'Hola ' + nombreEnMayusculas + '!!'
+}
+
+console.log(otroSaludoEnMayusculasArrowFn('Victor'))
+console.log(otroSaludoEnMayusculasArrowFn())
