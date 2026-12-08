@@ -39,8 +39,22 @@
 
     // Keydown, se desencadena cuando presionamos cualquier tecla
     
-    document.addEventListener('keydown', function() {
-      console.log('Presionaste una tecla')
+    document.addEventListener('keydown', function(event) {
+      console.log('Presionaste una tecla', event)
+
+      console.log(event.keyCode) // Código ASCII
+      console.log(event.key) // Letra presionada
+
+      let textoSalida = ''
+
+      if (event.keyCode === 32) {
+        textoSalida = 'TECLA ESPACIO'
+      } else {
+        textoSalida = event.key
+      }
+
+      tecla.textContent = event.keyCode
+      caracter.textContent = textoSalida
     })
 
     // console.log(tecla.textContent) // Lectura de propiedades
