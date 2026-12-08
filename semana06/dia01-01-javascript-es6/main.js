@@ -147,3 +147,28 @@ const otroSaludoEnMayusculasArrowFn = (nombre = 'Anónimo') => {
 
 console.log(otroSaludoEnMayusculasArrowFn('Victor'))
 console.log(otroSaludoEnMayusculasArrowFn())
+
+// Template strings (template literals)
+// Otra forma de crear cadenas de texto
+// backticks (`) <- alt gr + }
+
+const unNombre = 'Victor'
+const unaEdad = 40
+
+console.log('Hola, me llamo ' + unNombre + ' y tengo ' + unaEdad + ' años.')
+
+const mensaje = `Hola, me llamo ${unNombre}
+y tengo ${unaEdad} años.
+Y la suma de 49 + 96 es ${49 + 96}`
+
+console.log(mensaje)
+
+// Otro ejemplo 
+
+const listaDeNumeros2 = [25, 8, 288, 65, 76, 189, 66]
+
+console.log(Math.max(25, 8, 288, 65, 76, 189, 66))
+console.log(Math.max(listaDeNumeros2)) // NaN
+
+console.log(Math.max(...listaDeNumeros2)) // 288
+console.log(Math.min(...listaDeNumeros2)) // 8
