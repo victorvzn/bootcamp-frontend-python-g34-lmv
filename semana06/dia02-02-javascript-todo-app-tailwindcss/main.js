@@ -48,6 +48,8 @@ taskAdd.addEventListener('click', function(event) {
 
 taskList.addEventListener('click', function(event) {
   console.log('Hice click en cualquier parte de la lista del ul')
+
+  console.log({ event })
   
   const target = event.target // ELemento presionado
   
