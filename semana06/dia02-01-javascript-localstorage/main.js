@@ -20,3 +20,20 @@ localStorage.removeItem('color')
 // localStorage.clear()
 
 // Guardar objetos o arreglos
+
+// Importante: tenemos que convertirlos a cadenas de texto si los guardamos
+
+const user = { name: 'Victor', age: 40 }
+
+// Guardar un objeto/array
+localStorage.setItem('user', user) // [object Object] ❓
+// El método stringify convierte el objeto en objeto/arreglo tipo adena
+localStorage.setItem('user', JSON.stringify(user)) // ✅
+
+// Obtener o recuperar un objeto/array
+const user2 = localStorage.getItem('user')
+// La propiedad parse convierte el objeto tipo cadena en objeto/arreglo
+const user3 = JSON.parse(localStorage.getItem('user'))
+
+console.log(typeof user2) // string
+console.log(user3, user3.name, user3.age) // {name: 'Victor', age: 40} 'Victor' 40
