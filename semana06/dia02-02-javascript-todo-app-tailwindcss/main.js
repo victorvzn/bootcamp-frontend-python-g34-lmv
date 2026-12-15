@@ -15,11 +15,23 @@ taskAdd.addEventListener('click', function(event) {
   const li = document.createElement('li')
 
   // TODO: 02 - Añadir un checkbox al li
+  const checkbox = document.createElement('input')
+  // checkbox.type = 'checkbox'
+  checkbox.setAttribute('type', 'checkbox')
+  li.appendChild(checkbox) // Añadiendo el checkbox dentro del li
 
   // TODO: 03 - Añadir el elemento span al elemento li con el texto de la caja taskInput
+  const span = document.createElement('span')
+  span.textContent = taskInput.value
+  li.appendChild(span)
 
-  li.textContent = taskInput.value
+  // TODO: 04 - Añadir el elmento button al elemento li
+  const button = document.createElement('button')
+  button.textContent = 'Borrar'
+  button.classList = 'border border-red-700 font-medium text-sm px-2 py-1 text-red-500 rounded-lg hover:text-white hover:bg-red-700 duration-300 cursor-pointer'
+  li.appendChild(button)
 
+  // li.textContent = taskInput.value
   taskList.appendChild(li)
 
   taskInput.value = ''
