@@ -8,13 +8,24 @@ const taskList = document.querySelector('.task__list')
 
 taskAdd.addEventListener('click', function(event) {
   // Se ejecutará cuando hagamos click en el botón 'Añadir tarea'
-  console.log('Click!!!')
+  console.log('Click!!!', taskInput.value)
+
+  // 01 - Añadir un elemento li al elemento de la clase task__list
+
+  const li = document.createElement('li')
+
+  li.textContent = taskInput.value
+
+  taskList.appendChild(li)
+
+  taskInput.value = ''
+
 
   // MANEJO DEL DOM: Formar de crear elementos dinámicamente con el DOM de Javascript
-  const button = document.createElement('button')
-  console.log({ button })
-  button.textContent = 'Hola soy un botón'
-  document.body.appendChild(button)
+  // const button = document.createElement('button')
+  // console.log({ button })
+  // button.textContent = 'Hola soy un botón'
+  // document.body.appendChild(button)
 })
 
 // console.log(taskInput)
