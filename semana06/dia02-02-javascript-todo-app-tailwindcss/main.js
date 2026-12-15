@@ -44,6 +44,21 @@ taskAdd.addEventListener('click', function(event) {
   // document.body.appendChild(button)
 })
 
+// TODO: 05 - Permitir que el boton borrar remueva una tarea de la lista
+
+taskList.addEventListener('click', function(event) {
+  console.log('Hice click en cualquier parte de la lista del ul')
+  
+  const target = event.target // ELemento presionado
+  
+  if (target.tagName === 'BUTTON') {
+    console.log('Eliminando tarea...')
+    target.parentElement.remove() // parentElement representa en este caso al li
+  }
+
+  // TODO: 06 - Permitir que el checkbox complete la tarea tachando el texto
+})
+
 // console.log(taskInput)
 // console.log(taskAdd)
 // console.log(taskList)
