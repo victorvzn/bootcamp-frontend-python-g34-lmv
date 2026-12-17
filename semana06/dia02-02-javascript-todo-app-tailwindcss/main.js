@@ -59,6 +59,9 @@ taskList.addEventListener('click', function(event) {
   }
 
   // TODO: 06 - Permitir que el checkbox complete la tarea tachando el texto
+  if (target.tagName === 'INPUT' && target.type === 'checkbox') {
+    target.parentElement.style = 'color: red;'
+  }
 })
 
 // console.log(taskInput)
